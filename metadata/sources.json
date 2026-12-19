@@ -520,6 +520,12 @@
     "via": "label",
     "nhtsaMakeId": null
   },
+  "checker": {
+    "wikidataId": null,
+    "via": "none",
+    "nhtsaMakeId": 13025,
+    "nhtsaName": "CHECKER"
+  },
   "chery": {
     "wikidataId": "Q591001",
     "label": "Chery",
@@ -2943,6 +2949,14 @@
     "description": "Chinese bus manufacturer based in Zhengzhou, Henan, China",
     "via": "label",
     "nhtsaMakeId": null
+  },
+  "zap": {
+    "wikidataId": "Q135900",
+    "label": "ZAP",
+    "description": "American automobile company",
+    "via": "label",
+    "nhtsaMakeId": 3813,
+    "nhtsaName": "ZAP"
   },
   "zarooq-motors": {
     "wikidataId": null,

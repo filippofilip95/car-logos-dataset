@@ -1,12 +1,12 @@
 # Car Logos Dataset
 
-> 435 car manufacturer logos (original, optimized, 256 px thumb) with JSON metadata. Use it as a static, read-only API through jsDelivr: one data.json, image URLs pinned to the release tag.
+> 437 car manufacturer logos (original, optimized, 256 px thumb) with JSON metadata. Use it as a static, read-only API through jsDelivr: one data.json, image URLs pinned to the release tag.
 
 Logos come from https://www.carlogos.org/ and a few local sources; each brand's `image.source` links the original. Logos are trademarks of their respective owners, for identification only. Code and metadata are MIT licensed.
 
 ## Data
 
-- [data.json (v2.8.0)](https://cdn.jsdelivr.net/gh/filippofilip95/car-logos-dataset@v2.8.0/logos/data.json): every brand with `name`, `slug`, `wikidataId`, `country` (ISO 3166-1 alpha-2), `founded` (year), `nhtsaMakeId` (null when unknown; Wikidata CC0, NHTSA vPIC public domain) and `image` (`thumb`, `optimized`, `original` on jsDelivr, `source`)
+- [data.json (v2.9.0)](https://cdn.jsdelivr.net/gh/filippofilip95/car-logos-dataset@v2.9.0/logos/data.json): every brand with `name`, `slug`, `wikidataId`, `country` (ISO 3166-1 alpha-2), `founded` (year), `nhtsaMakeId` (null when unknown; Wikidata CC0, NHTSA vPIC public domain) and `image` (`thumb`, `optimized`, `original` on jsDelivr, `source`)
 - [Use as an API (CDN)](https://github.com/filippofilip95/car-logos-dataset#use-as-an-api-cdn): pinned vs `@latest`, fetch examples in JavaScript and Python
 
 ## Docs

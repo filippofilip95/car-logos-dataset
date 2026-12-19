@@ -57,11 +57,15 @@
   {
     "name": "Checker",
     "slug": "checker",
-    "fileName": "checker.png"
+    "fileName": "checker.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Checkermotoslogo.svg",
+    "license": "Public domain (Wikimedia Commons)"
   },
   {
     "name": "ZAP",
     "slug": "zap",
-    "fileName": "zap.png"
+    "fileName": "zap.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Zap-logo.svg",
+    "license": "Public domain (Wikimedia Commons)"
   }
 ]

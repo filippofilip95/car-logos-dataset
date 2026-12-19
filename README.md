@@ -1,12 +1,12 @@
 # Car Logos Dataset 🚗
 
-A comprehensive collection of **435 car manufacturer logos** with multiple size variations and metadata. This dataset provides high-quality logos in different formats, making it perfect for automotive-related applications, research, or design projects.
+A comprehensive collection of **437 car manufacturer logos** with multiple size variations and metadata. This dataset provides high-quality logos in different formats, making it perfect for automotive-related applications, research, or design projects.
 
 Maintained by [Digitaliko](https://www.digitaliko.com/work/car-logos-dataset), a Slovak studio building custom software and AI agents.
 
 ## 📦 Features
 
-- 435 unique car manufacturer logos
+- 437 unique car manufacturer logos
 - Three size variations for each logo:
     - Original high-resolution images
     - Optimized versions (smaller file size, maintained quality)
@@ -16,6 +16,8 @@ Maintained by [Digitaliko](https://www.digitaliko.com/work/car-logos-dataset), a
 - Last full crawl: November 25, 2026 (see [What's new](#whats-new))
 
 ## What's new
+
+**v2.9.0**: two brands added from Wikimedia Commons (public domain): Checker and ZAP, contributed in #33 by @tanchez1236. Their metadata comes from the same Wikidata and NHTSA run.
 
 **v2.8.0**: every brand gets `wikidataId`, `country`, `founded` and `nhtsaMakeId` from Wikidata (CC0) and NHTSA vPIC (public domain), null when unknown (see [Brand metadata](#brand-metadata)). The hosted API returns them and filters `/brands?country=DE`. No logo changed.
 
