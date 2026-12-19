@@ -1,7 +1,7 @@
 {
   "name": "car-logos-dataset",
-  "version": "2.4.0",
-  "description": "A comprehensive collection of 383 car manufacturer logos with multiple size variations and metadata",
+  "version": "2.8.0",
+  "description": "A comprehensive collection of 435 car manufacturer logos with multiple size variations and metadata",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/filippofilip95/car-logos-dataset.git"
@@ -10,6 +10,14 @@
   "main": "src/index.ts",
   "scripts": {
     "start": "NODE_OPTIONS=\"--max-old-space-size=4096\" tsx src/index.ts",
+    "validate": "node scripts/validate.mjs",
+    "report": "tsx src/report.ts",
+    "apply": "tsx src/apply.ts",
+    "urls": "tsx src/urls.ts",
+    "metadata": "tsx src/metadata.ts",
+    "sync:r2": "node scripts/sync-r2.mjs",
+    "version": "npm run urls && git add logos/data.json",
+    "test": "tsx --test src/*.test.ts",
     "prettify": "prettier --write ."
   },
   "dependencies": {
@@ -17,7 +25,7 @@
     "cheerio": "^1.0.0-rc.9",
     "node-fetch": "^3.1.1",
     "queue": "^6.0.2",
-    "sharp": "^0.28.2",
+    "sharp": "^0.35.5",
     "slugify": "^1.5.3",
     "tsx": "^4.19.2"
   },
