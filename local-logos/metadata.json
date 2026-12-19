@@ -53,5 +53,19 @@
     "fileName": "onvo.png",
     "source": "https://commons.wikimedia.org/wiki/File:Onvo_logo.svg",
     "license": "Public domain (Wikimedia Commons)"
+  },
+  {
+    "name": "Checker",
+    "slug": "checker",
+    "fileName": "checker.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Checkermotoslogo.svg",
+    "license": "Public domain (Wikimedia Commons)"
+  },
+  {
+    "name": "ZAP",
+    "slug": "zap",
+    "fileName": "zap.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Zap-logo.svg",
+    "license": "Public domain (Wikimedia Commons)"
   }
 ]
